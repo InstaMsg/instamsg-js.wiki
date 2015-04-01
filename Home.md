@@ -7,7 +7,7 @@ This is a reference guide for InstaMsg IoT messaging cloud service.
 
 ###   Create an InstaMsg account & get API Keys
 
-[create an Instamsg account](https://web.instamsg.io/signup) and [follow these steps to get](http://instamsg.io/docs/quick-start) your  _`client_id`_ & _`client_secret`_ .
+[create an Instamsg account](https://platform.instamsg.io/signup) and [follow these steps to get](http://instamsg.io/docs/quick-start) your  _`client_id`_ & _`client_secret`_ .
 
 
 ###  Include the Instamsg Client library
