@@ -11,7 +11,7 @@ This is a reference guide for InstaMsg IoT messaging cloud service.
 
 
 ###  Include the Instamsg Client library
-`<script src="http://instamsg.io/clients/instamsg-beta.min.js"></script>`
+`<script src="//platform.instamsg.io/beta/instamsg.min.js"></script>`
 ### Get a new Instamsg instance
 ````javascript
 var instaMsg = instamsg.InstaMsg(client_id,client_auth_token,
