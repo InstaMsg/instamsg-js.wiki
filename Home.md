@@ -2,7 +2,7 @@
 
 ###  Description
 This is a reference guide for InstaMsg IoT messaging cloud service.
-
+InstaMsg IoT messaging cloud service provided pub-sub based massaging and one-2-one (Client to Client) messaging. See the below [examples](#examples) for more descriptions about pub-sub and one-2-one messaging. But before continue to examples, you must have an InstaMsg account. If you don't have please [create an Instamsg account](https://platform.instamsg.io/signup).
 ***
 
 ###   Create an InstaMsg account & get API Keys
@@ -55,6 +55,8 @@ instaMsg.send(topic,message,qos,replyHandler,resultHandler,timeout)
 `replyHandler` is a callback for message reply, it will call when reply of message is received with message  passed as parameter.
 `resultHandler` is a callback for result of subscribe request, it will call with [result](https://github.com/InstaMsg/instamsg-js/wiki#result) passed as parameter.
 ***
+
+# Examples
 
 ## Result
 `resultHandler` will return result object, result object contains 4 methods.<br/>
