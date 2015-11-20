@@ -11,7 +11,7 @@ Follow these steps to create InstaMsg clients:
 * [Create an Instamsg account](https://platform.instamsg.io/signup) if you don't have.
 * Login to your InstaMsg account and create an app.
 * Create a tenant for your app.
-* Create two clients for the tenant, and note down your client id and auth token for both.
+* Create two clients for that tenant, and note down their client id and auth token for both clients.
 
 For more help to create account and clients.[Visit](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing) and continue with step 1 in doc.
 
@@ -61,11 +61,44 @@ instaMsg.send(recipient_client_id, message, qos, replyHandler, resultHandler, ti
 `resultHandler` is a callback for result of subscribe request, it will call with [result](https://github.com/InstaMsg/instamsg-js/wiki#result) passed as parameter.
 ***
 
-# Examples
-
 ## Result
 `resultHandler` will return result object, result object contains 4 methods.<br/>
 * **result.failed() :**   return true if request not successfully completed. <br/>
 * **result.cause()  :**     return cause of failure. <br/>
 * **result.succeeded() :**  return true if request successfully completed. <br/>
 * **result.result() :**     return result of request. <br/>
+
+
+## Examples
+We have created two [examples](https://github.com/InstaMsg/instamsg-js/tree/master/examples) for your help. 
+one is for [pub-sub messaging](https://github.com/InstaMsg/instamsg-js/tree/master/examples/pub-sub) and another is for one-2-one messaging.
+
+But before continuing, get the code:
+````
+git clone https://github.com/InstaMsg/instamsg-js.git
+````
+
+# pub-sub messaging example
+For IoT based pub-sub messaging you must have two IntaMsg clients. If don't have create first.  
+In such messaging one client publish messages on a topic and other client get these messages who has subscribed on that topic.  
+So, first we need to update publish topic name for client 1 and subscribe topic name for client 2 on InstaMsg server. For more [help](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing), where to update pub-sub topics.
+
+
+In this example client 1 publish a message on a topic in every 3 seconds.
+
+**Follow these steps to run subscriber example:**  
+**Note:** we are assuming that client 2 is acting  as subscriber.
+
+1. Go to the instamsg-js/examples/pub-sub/subscriber directory. 
+2. Update clientId, clientAuthToken, topic, in subscriber.js file.
+3. Open index.html in new browser tab, it will automatically start connecting on InstaMsg server.
+4. As you get connected on InstaMsg server, you will see all messages that you have received messages on subscribed topic.
+
+**Follow these steps to run publisher example:**   
+**Note:** we are assuming that client 1 is used as publisher.
+
+1. Go to the instamsg-js/examples/pub-sub/publisher directory. 
+2. Update clientId, clientAuthToken, topic, message in publisher.js file.
+3. open index.html in new browser tab,it will automatically start connecting on InstaMsg server.
+4. As you get connected on InstaMsg server,you will see all the messages being published on a topic. This example publish your message in every 3 seconds.
+
