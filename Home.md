@@ -2,13 +2,18 @@
 
 ###  Description
 This is a reference guide for InstaMsg IoT messaging cloud service.
-InstaMsg IoT messaging cloud service provided pub-sub based massaging and one-2-one (Client to Client) messaging. See the below [examples](#examples) for more descriptions about pub-sub and one-2-one messaging. But before continue to examples, you must have an InstaMsg account. If you don't have please [create an Instamsg account](https://platform.instamsg.io/signup).
+InstaMsg IoT messaging cloud service provided pub-sub based massaging and one-2-one (Client to Client) messaging. See the below [examples](#examples) for more descriptions about pub-sub and one-2-one messaging. But before continue to examples, you must have an InstaMsg account. If you don't have please [create an Instamsg account](https://platform.instamsg.io/signup) and create 2 clients using below [steps](#create-an-instamsg-account--get-api-keys).
 ***
 
-###   Create an InstaMsg account & get API Keys
+### Create an InstaMsg account & get API Keys
 
-[create an Instamsg account](https://platform.instamsg.io/signup) and [follow these steps to get](http://instamsg.io/docs/quick-start) your  _`client_id`_ & _`client_auth_token`_ .
+Follow these steps to create InstaMsg clients:
+* [Create an Instamsg account](https://platform.instamsg.io/signup) if you don't have.
+* Login to your InstaMsg account and create an app.
+* Create a tenant for your app.
+* Create two clients for the tenant, and note down your client id and auth token for both.
 
+[For more help.](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
 
 ###  Include the Instamsg Client library
 `<script src="//platform.instamsg.io/beta/instamsg.min.js"></script>`
