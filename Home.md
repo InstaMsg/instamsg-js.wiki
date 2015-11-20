@@ -13,7 +13,7 @@ Follow these steps to create InstaMsg clients:
 * Create a tenant for your app.
 * Create two clients for the tenant, and note down your client id and auth token for both.
 
-[For more help.](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing)
+For more help to create account and clients.[Visit](https://docs.google.com/document/d/1Xqg0x25X1Nn_TkuZ90ZCQuBAOq75qIvZyntXyqz1JaA/edit?usp=sharing) and continue with step 1 in doc.
 
 ###  Include the Instamsg Client library
 `<script src="//platform.instamsg.io/beta/instamsg.min.js"></script>`
