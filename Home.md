@@ -50,7 +50,7 @@ instaMsg.publish(topic,message,qos,dup,resultHandler,timeout)
 
 ### OneToOne Message to a client
 ````javascript
-instaMsg.send(topic,message,qos,replyHandler,resultHandler,timeout)
+instaMsg.send(recipient_client_id, message, qos, replyHandler, resultHandler, timeout)
 ````
 `replyHandler` is a callback for message reply, it will call when reply of message is received with message  passed as parameter.
 `resultHandler` is a callback for result of subscribe request, it will call with [result](https://github.com/InstaMsg/instamsg-js/wiki#result) passed as parameter.
