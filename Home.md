@@ -85,7 +85,9 @@ where `connectHandler` is callback for connection <br/>
 
 ### Close the instamsg connection
 
-**instaMsg.close() :** to close connection.
+````javascript
+instaMsg.close()
+````
 
 ### Subscribe to a topic
 
