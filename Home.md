@@ -47,10 +47,21 @@ Open **subscriber/subscriber.js**, and change the first 3 lines to
 `var clientAuthToken = 'any-password-1';`    
 `var topic = 'listener_topic';` 
 
-
 ##4)
+Open **subscriber/index.html** in a browser.
+Following page should be rendered ::
+
+<insert screenshot>
+
+
+##5)
 Open **publisher/publisher.js**, and change the first 3 lines to
 
 `var clientId = '2ebb9430-aa9d-11e4-a4c6-404014d5dd81';`   
 `var clientAuthToken = 'any-password-2';`    
 `var topic = 'listener_topic';`  
+
+
+##6)
+Open **publisher/index.html** in another tab in a browser.
+This page should start showing successful sending of messages as per <insert screenshot>, and the subscriber-page should start showing the received messages, as per <insert screenshot>
