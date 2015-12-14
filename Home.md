@@ -2,7 +2,7 @@
 ***
 # Purpose
 
-This page lists down the steps to run the Hello-World scenario, using the IOT-platform called InstaMsg.   
+This page lists down the steps to run the IOT-Hello-World scenario, using the IOT-platform called InstaMsg.   
 In particular, we will use the following two apps ::
 
 * **publisher**, which publishes MQTT-messages on a topic.
