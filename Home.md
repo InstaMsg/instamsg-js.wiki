@@ -79,9 +79,9 @@ where `connectHandler` is callback for connection <br/>
        `disConnectHandler` is callback for disconnection <br/>
        `oneToOneMessageHandler` is handler for messages published to <client_id> topic <br/>
       `options` is a hash which can contain:<br/>
-       _enableSocket_ = true if Web-Socket is enabled default false <br/>
-       _enableSsl_ =    true if ssl is enabled default true <br/>
-       _keepAliveTimer_ = 1000  time to keep request alive in milliseconds.
+       enableSocket = true if Web-Socket is enabled default false <br/>
+       enableSsl =    true if ssl is enabled default true <br/>
+       keepAliveTimer = 1000  time to keep request alive in milliseconds.
 
 **instaMsg.close() :** to close instaMsg connection.
 
