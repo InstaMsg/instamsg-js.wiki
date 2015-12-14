@@ -64,4 +64,4 @@ Open **publisher/publisher.js**, and change the first 3 lines to
 
 ##6)
 Open **publisher/index.html** in another tab in a browser.
-This page should start showing successful sending of messages as per **insert screenshot**, and the subscriber-page should start showing the received messages, as per **insert screenshot**
+This page should start showing successful sending of messages as per **![](https://6a7cffd1a302fb797d37-6602ad2a572248d2c09bffcd69af7d78.ssl.cf2.rackcdn.com/2.png)**, and the subscriber-page should start showing the received messages, as per **![](https://6a7cffd1a302fb797d37-6602ad2a572248d2c09bffcd69af7d78.ssl.cf2.rackcdn.com/3.png)**
