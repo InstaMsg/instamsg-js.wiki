@@ -51,7 +51,7 @@ Open **subscriber/subscriber.js**, and change the first 3 lines to
 Open **subscriber/index.html** in a browser.
 Following page should be rendered ::
 
-**insert screenshot**
+**![](https://6a7cffd1a302fb797d37-6602ad2a572248d2c09bffcd69af7d78.ssl.cf2.rackcdn.com/1.png)**
 
 
 ##5)
