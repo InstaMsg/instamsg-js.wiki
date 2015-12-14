@@ -51,7 +51,7 @@ Open **subscriber/subscriber.js**, and change the first 3 lines to
 Open **subscriber/index.html** in a browser.
 Following page should be rendered ::
 
-<insert screenshot>
+**insert screenshot**
 
 
 ##5)
@@ -64,4 +64,4 @@ Open **publisher/publisher.js**, and change the first 3 lines to
 
 ##6)
 Open **publisher/index.html** in another tab in a browser.
-This page should start showing successful sending of messages as per <insert screenshot>, and the subscriber-page should start showing the received messages, as per <insert screenshot>
+This page should start showing successful sending of messages as per **insert screenshot**, and the subscriber-page should start showing the received messages, as per **insert screenshot**
